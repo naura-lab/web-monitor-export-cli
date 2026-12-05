@@ -1,0 +1,13 @@
+[
+  {
+    "name": "IANA Example Root",
+    "url": "https://example.com",
+    "expected_status": 200,
+    "keyword": "Example Domain"
+  },
+  {
+    "name": "IANA Example Org",
+    "url": "https://example.org",
+    "expected_status": 200
+  }
+]
